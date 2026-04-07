@@ -13,4 +13,3 @@ I used the Service Layer to keep logic separate from controllers and the State P
 
 ### Helpful Commands
 - `php artisan subscriptions:process-lifecycle`: The project's cron job. It checks for expired trials and past due accounts.
-- `php artisan test`: Run the full test suite.
